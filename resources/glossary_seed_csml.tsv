@@ -1,0 +1,45 @@
+machine learning	machine-learning;Machine Learning	en	csml	hyphen and mid-sentence caps drift
+deep learning	Deep Learning	en	csml	mid-sentence capitals drift
+artificial intelligence	Artificial Intelligence	en	csml	mid-sentence capitals drift
+neural network	neural net;Neural Network	en	csml	clipping and capitalisation drift
+convolutional neural network	convolutional neural net;Convolutional Neural Network	en	csml	clipping and capitalisation drift
+recurrent neural network	recurrent neural net;Recurrent Neural Network	en	csml	clipping and capitalisation drift
+long short-term memory	long short term memory;long-short-term memory	en	csml	hyphen placement drifts in the compound
+large language model	Large Language Model	en	csml	mid-sentence capitals drift
+fine-tuning	fine tuning;finetuning	en	csml	open and closed forms drift
+pre-training	pretraining;pre training	en	csml	open and closed forms drift
+zero-shot learning	zero shot learning;Zero-Shot Learning	en	csml	hyphen and capitalisation drift
+few-shot learning	few shot learning;Few-Shot Learning	en	csml	hyphen and capitalisation drift
+self-supervised learning	self supervised learning;Self-Supervised Learning	en	csml	hyphen and capitalisation drift
+semi-supervised learning	semisupervised learning;semi supervised learning	en	csml	closed and open forms drift
+reinforcement learning	Reinforcement Learning	en	csml	mid-sentence capitals drift
+transfer learning	Transfer Learning	en	csml	mid-sentence capitals drift
+multi-task learning	multitask learning;multi task learning	en	csml	closed and open forms drift
+support vector machine	support-vector machine;Support Vector Machine	en	csml	hyphen and capitalisation drift
+random forest	Random Forest	en	csml	mid-sentence capitals drift
+gradient descent	Gradient Descent	en	csml	mid-sentence capitals drift
+backpropagation	back-propagation;back propagation	en	csml	hyphenated and open forms drift
+overfitting	over-fitting	en	csml	hyphenated form appears in drafts
+regularization	regularisation	en	csml	US and UK spellings drift
+hyperparameter	hyper-parameter	en	csml	hyphenated form appears in drafts
+batch normalization	batch normalisation;Batch Normalization	en	csml	UK spelling and capitals drift
+dataset	data set	en	csml	open form still common in drafts
+cross-validation	cross validation;Cross-Validation	en	csml	hyphen and capitalisation drift
+multi-head attention	multihead attention;multi head attention	en	csml	closed and open forms drift
+self-attention	self attention;Self-Attention	en	csml	hyphen and capitalisation drift
+generative adversarial network	generative adversarial net;Generative Adversarial Network	en	csml	clipping and capitalisation drift
+机器学习	机器学习方法;机器学习算法	zh	csml	三种写法常在同一稿中混用
+神经网络	神经网;神经网络模型	zh	csml	简称与全称混用
+卷积神经网络	卷积网;卷积神经网	zh	csml	简称与全称混用
+长短期记忆网络	长短时记忆网络;长短期记忆模型	zh	csml	词序与“模型”后缀混用
+大语言模型	大型语言模型;大模型	zh	csml	“大型/大”与简称混用
+预训练	预先训练	zh	csml	两种说法并存，需统一
+零样本学习	零次学习	zh	csml	两种译法并存，需统一
+少样本学习	小样本学习	zh	csml	“少/小”两种说法混用
+自监督学习	自我监督学习	zh	csml	两种说法并存，需统一
+强化学习	增强学习	zh	csml	两种通行译名，全文需统一
+支持向量机	支持矢量机	zh	csml	“向量/矢量”译法混用
+梯度下降	梯度下降法;梯度下降算法	zh	csml	是否加“法/算法”不统一
+反向传播	反向传播算法;后向传播	zh	csml	简称与“后向”译法混用
+过拟合	过度拟合	zh	csml	两种说法并存，需统一
+生成对抗网络	生成式对抗网络;对抗生成网络	zh	csml	三种词序与写法混用
