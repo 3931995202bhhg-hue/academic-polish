@@ -1,0 +1,15 @@
+{
+  "case_id": "example-mini-abstract",
+  "title": "Sparse attention for long-context retrieval (EXAMPLE — not an evaluation case)",
+  "paper": "paper.txt",
+  "genre": "journal",
+  "note": "Bundled example used by `polish.py selftest`. Deliberately seeded with fixed defects so the demonstration exercises every gate.",
+  "output_contract": {
+    "polished_text": "the complete revised text, still editable",
+    "change_log": "one row per sentence: original, revised, change type, reason",
+    "glossary": "the term table that was enforced",
+    "qa_report": "per-gate verdict with located violations",
+    "needs_human": "items a human must confirm before the text is submitted",
+    "status": "success, partial or failed"
+  }
+}
