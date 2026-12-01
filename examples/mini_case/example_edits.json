@@ -1,0 +1,54 @@
+{
+  "_note": "EXAMPLE OUTPUT for the bundled demonstration case. Shows the depth expected of a real run: the sentence is tightened and brought to journal register, not merely spell-checked — while every number, citation and hedge is held fixed. Exampled output, not an evaluation case result.",
+  "batch": 1,
+  "items": [
+    {
+      "sid": "s0001",
+      "revised": "Sparse attention for long-context retrieval in small language models",
+      "types": [],
+      "reason": "title is already tight; no change needed"
+    },
+    {
+      "sid": "s0002",
+      "revised": "Abstract",
+      "types": [],
+      "reason": "section label"
+    },
+    {
+      "sid": "s0003",
+      "revised": "Sparse attention is a practical way to extend the context window of small language models.",
+      "types": ["concision", "register"],
+      "reason": "'has emerged as a practical way to' is filler; the claim is identical without it"
+    },
+    {
+      "sid": "s0004",
+      "revised": "Prior work shows that retrieval quality degrades once the context exceeds the training length (Smith et al., 2020).",
+      "types": ["agreement", "citation", "concision"],
+      "reason": "two agreement errors fixed, 'et al.' given its period, and 'the length seen during training' shortened to 'the training length'"
+    },
+    {
+      "sid": "s0005",
+      "revised": "We evaluate a sparse attention variant on three retrieval benchmarks with 12,000 passages and report a 7.5% gain in top-5 accuracy at unchanged latency.",
+      "types": ["term_unify", "punctuation", "concision"],
+      "reason": "hyphenated term unified to the document form, comma splice replaced, and the second clause compressed without dropping the latency result"
+    },
+    {
+      "sid": "s0006",
+      "revised": "Our results suggest that sparse attention may cut the cost of long-context inference.",
+      "types": ["term_unify", "concision"],
+      "reason": "title-case variant unified; 'reduce' -> 'cut' is shorter at identical strength, and the hedge is untouched"
+    },
+    {
+      "sid": "s0007",
+      "revised": "The effect is strongest for queries whose evidence comes from more than one document.",
+      "types": ["grammar", "concision"],
+      "reason": "duplicated determiner removed; the relative clause becomes 'whose evidence comes from', which is shorter and keeps the 'more than one' threshold exactly as written"
+    },
+    {
+      "sid": "s0008",
+      "revised": "These findings indicate that sparse attention is a sensible default for retrieval-augmented generation.",
+      "types": ["agreement", "register"],
+      "reason": "plural subject takes the plural verb; 'reasonable' -> 'sensible' for journal register at the same claim strength"
+    }
+  ]
+}
