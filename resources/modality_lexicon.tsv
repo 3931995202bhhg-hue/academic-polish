@@ -1,0 +1,24 @@
+# modality_lexicon.tsv — extends the built-in tier table. lang<TAB>tier<TAB>cue
+# tier 4 asserted | 3 evidence reported | 2 suggested | 1 possible
+# Chinese academic hedges that the base table does not cover.
+zh	2	有望
+zh	2	初步
+zh	2	倾向于
+zh	2	大体上
+zh	1	尚待
+zh	1	有待
+zh	1	或可
+zh	1	疑似
+zh	1	未必
+zh	1	难以断言
+# English claim verbs / hedges common in ML and biomedical writing.
+en	2	hint at
+en	2	point toward
+en	2	it is plausible
+en	2	we anticipate
+en	2	we posit
+en	1	it is unclear
+en	1	remains unclear
+en	1	we cannot exclude
+en	1	arguably
+en	1	provisionally
