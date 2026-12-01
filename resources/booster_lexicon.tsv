@@ -1,0 +1,9 @@
+# booster_lexicon.tsv — intensity words that do not name a claim tier.
+# lang<TAB>cue
+zh	尤为
+zh	极为
+zh	格外
+zh	极大地
+en	exceedingly
+en	remarkably
+en	appreciably
