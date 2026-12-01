@@ -1,0 +1,45 @@
+cell viability	cell viabilities	en	biomed	mass noun wrongly pluralised in drafts
+randomized controlled trial	randomised controlled trial;randomized control trial	en	biomed	UK spelling and missing -led drift
+meta-analysis	meta analysis;metaanalysis	en	biomed	hyphen, open and closed forms drift
+case-control study	case control study;case–control study	en	biomed	hyphen, spacing and en dash drift
+cross-sectional study	cross sectional study;crosssectional study	en	biomed	hyphen, open and closed forms drift
+double-blind study	double blind study;doubleblind study	en	biomed	hyphen, open and closed forms drift
+placebo-controlled trial	placebo controlled trial	en	biomed	hyphen often dropped before noun
+in vitro	in-vitro;invitro	en	biomed	hyphenated and closed Latin forms drift
+in vivo	in-vivo;invivo	en	biomed	hyphenated and closed Latin forms drift
+genome-wide association study	genome wide association study	en	biomed	hyphen often dropped before noun
+single-nucleotide polymorphism	single nucleotide polymorphism	en	biomed	hyphen often dropped before noun
+next-generation sequencing	next generation sequencing	en	biomed	hyphen often dropped before noun
+real-time polymerase chain reaction	real time polymerase chain reaction	en	biomed	hyphen often dropped before noun
+enzyme-linked immunosorbent assay	enzyme linked immunosorbent assay	en	biomed	hyphen often dropped before noun
+western blot	Western blot;western-blot	en	biomed	capitalisation and hyphen drift
+immunohistochemistry	immuno-histochemistry	en	biomed	hyphenated form appears in drafts
+health care	healthcare	en	biomed	open and closed forms drift
+body weight	bodyweight	en	biomed	closed form appears in drafts
+T cell	T-cell	en	biomed	hyphenation style varies by journal
+CRISPR-Cas9	CRISPR/Cas9;CRISPR Cas9	en	biomed	slash and space replace the hyphen
+COVID-19	Covid-19;COVID19	en	biomed	case and hyphen drift
+SARS-CoV-2	SARS-CoV2;SARS CoV-2	en	biomed	hyphen placement drifts
+follow-up	followup	en	biomed	closed form appears in drafts
+endpoint	end point;end-point	en	biomed	open and hyphenated forms drift
+comorbidity	co-morbidity	en	biomed	hyphenated form appears in drafts
+knockout	knock-out	en	biomed	hyphenated form appears in drafts
+p-value	P-value;p value	en	biomed	capital P and spaced form drift
+side effect	side-effect	en	biomed	hyphenated noun form appears in drafts
+Alzheimer's disease	Alzheimer disease	en	biomed	possessive form varies by journal
+type 2 diabetes	Type 2 Diabetes;type-2 diabetes	en	biomed	capitalisation and hyphen drift
+细胞活力	细胞存活率	zh	biomed	活力与存活率两种说法混用
+随机对照试验	随机对照实验	zh	biomed	“试验/实验”常混用
+荟萃分析	元分析	zh	biomed	两种译名并存，需统一
+病例对照研究	病例-对照研究	zh	biomed	是否加连字符不统一
+双盲试验	双盲实验	zh	biomed	“试验/实验”常混用
+体外实验	体外试验	zh	biomed	“实验/试验”常混用
+全基因组关联分析	全基因组关联研究	zh	biomed	“分析/研究”两种说法并存
+单核苷酸多态性	单核苷酸多态	zh	biomed	全称与简称混用
+二代测序	第二代测序;下一代测序	zh	biomed	三种称法并存，需统一
+酶联免疫吸附试验	酶联免疫吸附实验;酶标法	zh	biomed	“试验/实验”与简称混用
+蛋白质印迹	免疫印迹	zh	biomed	两种称法并存，需统一
+免疫组织化学	免疫组化	zh	biomed	全称与缩写混用
+T细胞	T淋巴细胞	zh	biomed	两种称法并存，需统一
+新型冠状病毒肺炎	新冠肺炎	zh	biomed	全称与简称混用
+阿尔茨海默病	阿尔兹海默病;老年痴呆症	zh	biomed	译名与俗称混用
