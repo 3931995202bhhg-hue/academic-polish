@@ -1,10 +1,2 @@
-# GITHUB_URL.txt — bundle-root declaration of the public repository
-#
-# Line 1: the public URL (e.g. https://github.com/<user>/academic-polish)
-# Line 2 (optional): the skill's path inside that repository
-#
-# This file is read by the platform from the bundle root. Do not put a URL here
-# until the repository is actually public — an unreachable link is worse than none.
-#
-# https://github.com/<user>/academic-polish
-# .
+https://github.com/3931995202bhhg-hue/academic-polish
+.
