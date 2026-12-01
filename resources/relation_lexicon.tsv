@@ -1,0 +1,21 @@
+# relation_lexicon.tsv — extends the built-in relation classes.
+# lang<TAB>relation<TAB>cue ; relations: causal | correlational | conditional
+# Cues here must be unambiguous in running prose. The bare Chinese conjunction 与 is
+# deliberately absent: it is far more often "A and B" than "A correlates with B", and
+# including it would flag ordinary coordination as a causal claim.
+en	causal	underlies
+en	causal	underlie
+en	causal	is mediated by
+en	causal	stems from
+en	causal	as a consequence of
+en	correlational	is predictive of
+en	correlational	is linked to
+en	correlational	co-varies with
+en	correlational	is associated with
+zh	causal	源于
+zh	causal	归因于
+zh	causal	致使
+zh	correlational	相关联
+zh	correlational	呈正相关
+zh	correlational	呈负相关
+zh	conditional	倘若
