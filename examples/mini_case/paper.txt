@@ -1,0 +1,5 @@
+Sparse attention for long-context retrieval in small language models
+
+Abstract
+
+Sparse attention has emerged as a practical way to extend the context window of small language models. Prior work show that retrieval quality degrade once the context exceeds the length seen during training (Smith et al, 2020). We  evaluate a sparse-attention variant on three retrieval benchmarks with 12,000 passages and report a 7.5% gain in top-5 accuracy,latency remains unchanged. Our results suggest that Sparse Attention may reduce the cost of long-context inference. The the effect is strongest for queries that require evidence from more than one document. These findings indicates that sparse attention is a reasonable default for retrieval-augmented generation.
