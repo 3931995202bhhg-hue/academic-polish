@@ -1,0 +1,160 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "academic-polish/result.json",
+  "title": "academic-polish result",
+  "description": "Machine-readable result written to /app/output/result.json. Fields named by the case output_contract are additionally promoted to the top level.",
+  "type": "object",
+  "required": ["case_id", "status", "skill", "counts", "qa", "artifacts", "provenance"],
+  "properties": {
+    "case_id": { "type": "string", "description": "identifier of the case being edited" },
+    "status": {
+      "type": "string",
+      "enum": ["success", "partial", "failed"],
+      "description": "success only when every hard gate passed and every editable sentence was answered; partial when artefacts exist but a gate failed or material was insufficient; failed when no revision exists"
+    },
+    "skill": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "const": "academic-polish" },
+        "version": { "type": "string" }
+      }
+    },
+    "style": {
+      "type": "object",
+      "description": "which style profile was assumed and on what evidence",
+      "properties": {
+        "genre": { "type": "string" },
+        "label": { "type": "string" },
+        "matched": { "type": "string" },
+        "evidence": { "type": "string", "enum": ["task.md", "default"] }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": ["sentences_total", "sentences_editable", "sentences_changed", "declared_edits", "needs_human"],
+      "properties": {
+        "sentences_total": { "type": "integer", "minimum": 0 },
+        "sentences_editable": { "type": "integer", "minimum": 0 },
+        "sentences_changed": { "type": "integer", "minimum": 0 },
+        "declared_edits": { "type": "integer", "minimum": 0 },
+        "needs_human": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "edit_summary": {
+      "type": "object",
+      "properties": {
+        "sentences": { "type": "integer" },
+        "changed": { "type": "integer" },
+        "unchanged": { "type": "integer" },
+        "declared_edits": { "type": "integer" },
+        "unlogged": { "type": "integer", "description": "textual changes with no declared edit; must be 0 for a passing run" },
+        "phantom": { "type": "integer" },
+        "mean_ratio_changed": { "type": "number" },
+        "max_ratio": { "type": "number" },
+        "type_histogram": { "type": "object", "additionalProperties": { "type": "integer" } }
+      }
+    },
+    "qa": {
+      "type": "object",
+      "required": ["passed", "failed_gates", "gates"],
+      "properties": {
+        "passed": { "type": "boolean" },
+        "failed_gates": { "type": "array", "items": { "type": "string" } },
+        "warned_gates": { "type": "array", "items": { "type": "string" } },
+        "violation_count": { "type": "integer" },
+        "gates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["gate", "severity", "passed", "detail"],
+            "properties": {
+              "gate": { "type": "string" },
+              "severity": { "enum": ["hard", "soft"] },
+              "passed": { "type": "boolean" },
+              "detail": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "terms": {
+      "type": "object",
+      "properties": {
+        "rows": { "type": "integer" },
+        "locked": { "type": "integer" },
+        "stats": { "type": "object" }
+      }
+    },
+    "language": {
+      "type": "object",
+      "description": "detected source language and whether the case asked for a language change",
+      "properties": {
+        "source": { "type": "string" },
+        "target": { "type": ["string", "null"] },
+        "translation_mode": { "type": "boolean" }
+      }
+    },
+    "needs_human": {
+      "type": "array",
+      "description": "items a human must confirm: claim-affecting edits, editor uncertainty, declared flags",
+      "items": {
+        "type": "object",
+        "required": ["sid", "kind"],
+        "properties": {
+          "sid": { "type": "string" },
+          "kind": { "type": "string" },
+          "reason": { "type": "string" },
+          "section": { "type": "string" },
+          "edit_type": { "type": "string" }
+        }
+      }
+    },
+    "uncertainty": {
+      "type": "array",
+      "description": "limitations of the run itself: missing engines, unreadable input, failed gates",
+      "items": { "type": "object" }
+    },
+    "artifacts": {
+      "type": "object",
+      "required": ["polished_text", "change_log", "glossary", "qa_report"],
+      "properties": {
+        "polished_text": { "type": "string" },
+        "polished_docx": { "type": ["string", "null"] },
+        "change_log": { "type": "string" },
+        "change_log_md": { "type": "string" },
+        "bilingual_pair": {
+          "type": ["string", "null"],
+          "description": "source/revision alignment; produced only when the case asks for a language change"
+        },
+        "glossary": { "type": "string" },
+        "qa_report": { "type": "string" },
+        "preview_html": { "type": "string" },
+        "preview_png": { "type": ["array", "null"], "items": { "type": "string" } }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["tool", "generated_at"],
+      "properties": {
+        "tool": { "type": "string" },
+        "generated_at": { "type": "string" },
+        "source": { "type": "string" },
+        "source_sha1": { "type": "string" },
+        "docx_engine": { "type": "string" },
+        "png_engine": { "type": "string" },
+        "checker": { "type": "string" }
+      }
+    },
+    "output_contract": {
+      "type": "object",
+      "description": "mirror of the case's declared output_contract plus per-field status",
+      "properties": {
+        "declared": { "type": "object" },
+        "filled": { "type": "object" },
+        "missing": { "type": "array", "items": { "type": "string" } },
+        "field_status": { "type": "object" }
+      }
+    }
+  }
+}
