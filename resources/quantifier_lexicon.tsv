@@ -1,0 +1,12 @@
+# quantifier_lexicon.tsv — extends the built-in quantifier classes.
+# lang<TAB>class<TAB>cue ; classes: universal | majority | existence | exclusive | threshold
+en	existence	a handful of
+en	majority	a majority of
+en	existence	a minority of
+zh	majority	绝大多数
+zh	majority	大半
+zh	universal	一切
+zh	universal	全都
+zh	exclusive	仅仅
+zh	threshold	不少于
+zh	threshold	不超过
